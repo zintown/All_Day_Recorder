@@ -1,0 +1,4 @@
+Attempt: isolated installation of official Python SDK v1 (mcp>=1.9,<2).
+Result: exit 1. Package source did not return a matching distribution.
+MCP stdio protocol test remains SKIPPED; G4 remains PARTIAL.
+No real MCP client/host connection was attempted after the installation failed.

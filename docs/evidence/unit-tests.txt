@@ -1,0 +1,15 @@
+Local re-run, 2026-12-03. Command: python -m unittest discover -s tests -v
+test_stdio_list_search_get ... skipped 'optional MCP SDK not installed'
+test_bad_file_does_not_block_good_file ... ok
+test_bounds_and_read_only ... ok
+test_chinese_search_and_paging ... ok
+test_docx ... ok
+test_duplicate_content_separate_sources ... ok
+test_gb18030 ... ok
+test_incremental_revision ... ok
+test_literal_search ... ok
+test_recent_file_deferred ... ok
+test_symlink_rejected ... ok
+Ran 11 tests in 0.054s
+OK (skipped=1)
+Exit: 0. Local synthetic test only; real MCP/hardware not verified.

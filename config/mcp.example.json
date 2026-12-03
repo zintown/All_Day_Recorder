@@ -1,0 +1,11 @@
+{
+  "mcpServers": {
+    "s6-transcripts": {
+      "command": "/ABSOLUTE/PATH/TO/.venv/bin/python",
+      "args": ["-m", "s6bridge.mcp_server"],
+      "env": {
+        "S6BRIDGE_DB": "/ABSOLUTE/PATH/TO/data/transcripts.sqlite3"
+      }
+    }
+  }
+}
